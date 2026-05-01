@@ -20,3 +20,29 @@ Check if a number is an Armstrong number
 #     z=(t*t*t)+z
 #     n=n//10
 # print(z)
+
+
+# n = int(input().strip())
+# if(n>=0):
+#     print("+")
+# else:
+#     print("-")
+
+
+# Factorial of a number
+# n = int(input().strip())
+# z=1
+# i=1
+# for i in range(i,n+1):
+#     z=z*i
+# print(z)
+
+# reversesthe array
+
+# arr = list(map(int,input().strip("[]").split(',')))
+# arr1=[]
+# n=len(arr)-1
+# while n>=0:
+#     arr1.append(arr[n])
+#     n=n-1
+# print(str(arr1).replace(" ", ""))
