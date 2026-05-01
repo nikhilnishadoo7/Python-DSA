@@ -1,0 +1,22 @@
+Find all Palindrome numbers in a given range
+# n =int(input().strip())
+# m =int(input().strip())
+# arr=[]
+# for i in range(n,m+1):
+#     v=i
+#     z=0
+#     while v>0:
+#         t=v%10
+#         z=(z*10)+t
+#         v=v//10
+#     if(i==z):
+#         arr.append(i)
+# print(arr)
+Check if a number is an Armstrong number
+# n =int(input().strip())
+# z=0
+# while n>0:
+#     t=n%10
+#     z=(t*t*t)+z
+#     n=n//10
+# print(z)
